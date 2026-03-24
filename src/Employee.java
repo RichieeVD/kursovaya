@@ -44,3 +44,5 @@ public class Employee {
         System.out.println("Сотрудник: " + fullName + ", Зарплата: " + salary);
     }
 }
+
+//coursework
